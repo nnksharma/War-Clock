@@ -1,5 +1,5 @@
 {
-    "timestamp": "2026-12-26T09:28:33.811464+00:00",
+    "timestamp": "2026-12-26T17:24:07.471746+00:00",
     "current_minutes": 0,
     "formatted_time": "12:00",
     "last_shift": -0.0,
@@ -7,7 +7,7 @@
     "ai_readout": {
         "kinetic_events": 2,
         "infrastructure_sites": 1,
-        "new_state_actors": 1,
+        "new_state_actors": 0,
         "international_treaties": 0
     }
 }
