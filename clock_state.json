@@ -1,12 +1,12 @@
 {
-    "timestamp": "2026-12-29T23:09:58.354272+00:00",
+    "timestamp": "2026-12-30T05:11:27.512864+00:00",
     "current_minutes": 0,
     "formatted_time": "12:00",
-    "last_shift": 0.0,
-    "latest_oil_price": 88.9,
+    "last_shift": -0.0,
+    "latest_oil_price": 88.31,
     "ai_readout": {
         "kinetic_events": 1,
-        "infrastructure_sites": 0,
+        "infrastructure_sites": 1,
         "new_state_actors": 0,
         "international_treaties": 0
     }
